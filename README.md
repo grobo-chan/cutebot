@@ -1,4 +1,4 @@
-Silly discord bot made by Grobochan for her frens
+Silly discord bot made by Grobochan for it's frens
 
 ## TODO List
 - [x] Ben Command
@@ -25,6 +25,16 @@ Silly discord bot made by Grobochan for her frens
 - [x] 8ball
 - [ ] More mod commands
 
+## CONTRIBUTING
+Please create any issues/PRs on the [Codeberg Repository](https://codeberg.org/grobo-chan/cutebot). 
+The [GitHub Repository](https://github.com/grobo-chan/cutebot) only exists as a code mirror 
+and Issue/PR Creation has been explicitly disabled on it for this reason. 
+(Also I might honestly delete the GitHub Repository if my hatred for Microsoft is really high)
+
+### AI Usage Policy
+Any contributions that utilize GenAI in any capacity will not be accepted.
+This is because the code that GenAI writes is usually unreliable and shit, along with a trillion other ethics concerns. 
+
 ## LICENSE
 Copyright (C) 2026 GroboChan
 
@@ -42,4 +52,4 @@ You should have received a copy of the GNU Affero General Public License
 along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 ## CREDITS
-- [GroboChan](https://github.com/grobo-chan): Did all the coding
+Made with ♥ by GroboChan
